@@ -7,6 +7,9 @@ Versions are dated by month, like `v2026.11`.
 
 ## Unreleased
 
+- bezel-charts is now pinned to exactly 1.12.0 instead of a minimum version. The checks redraw every chart
+  and compare it byte for byte, so a new Bezel Charts release could fail them on unrelated pull requests.
+  Future upgrades come as a Dependabot pull request, with the charts redrawn on that branch before merging
 - Social preview image in `assets/social-preview.png`, drawn from the real AI use figures, so shared links show a
   proper card
 
