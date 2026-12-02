@@ -1,0 +1,40 @@
+{
+  "options": {
+    "decimals": 1,
+    "heading": "Share of businesses using AI, by number of staff",
+    "height": 230,
+    "labels": [
+      "0 to 9 staff",
+      "10 to 49 staff",
+      "50 to 99 staff",
+      "100 to 249 staff",
+      "250 or more staff"
+    ],
+    "series": [
+      "Sep 2023",
+      "Sep 2026"
+    ],
+    "showValues": true,
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        9.1,
+        11.3,
+        14.5,
+        15,
+        18.7
+      ],
+      [
+        28.7,
+        36.1,
+        45.8,
+        50.4,
+        50.9
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

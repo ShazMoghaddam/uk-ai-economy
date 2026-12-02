@@ -108,7 +108,7 @@ def lc(text: str) -> str:
 
 def save(chart: bc.Chart, name: str) -> str:
     CHARTS.mkdir(exist_ok=True)
-    chart.save(CHARTS / f"{name}.svg")
+    chart.save(CHARTS / f"{name}.svg", spec=True)
     return f"../charts/{name}.svg"
 
 

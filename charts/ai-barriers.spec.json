@@ -1,0 +1,36 @@
+{
+  "options": {
+    "decimals": 1,
+    "heading": "Share of all businesses held back by each reason, September 2026",
+    "horizontal": true,
+    "labels": [
+      "Not enough AI expertise",
+      "Don't trust AI is safe or transparent",
+      "Cost",
+      "Security concerns",
+      "Can't see how to use it",
+      "Environmental impact",
+      "Rules and regulation",
+      "Staff are worried",
+      "Can't get the right product"
+    ],
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        9.3,
+        9.2,
+        7.7,
+        6.8,
+        6.2,
+        5,
+        3.9,
+        3.8,
+        1.8
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
