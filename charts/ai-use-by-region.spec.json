@@ -1,0 +1,43 @@
+{
+  "options": {
+    "decimals": 1,
+    "goal": 46.3,
+    "heading": "Share of surveyed businesses using AI, by nation and region",
+    "horizontal": true,
+    "labels": [
+      "London",
+      "North West",
+      "South East",
+      "Wales",
+      "Yorkshire & the Humber",
+      "South West",
+      "East Midlands",
+      "West Midlands",
+      "East of England",
+      "North East",
+      "Scotland",
+      "Northern Ireland"
+    ],
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        52.9,
+        48,
+        47.5,
+        47.2,
+        47.1,
+        46.5,
+        46.1,
+        45.8,
+        45.2,
+        44.9,
+        43.7,
+        36.2
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
