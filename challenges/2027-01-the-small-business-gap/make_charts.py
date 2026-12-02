@@ -4,7 +4,6 @@ numbers always agree. Run from the repository root:
     python challenges/2027-01-the-small-business-gap/make_charts.py
 """
 
-import random
 from pathlib import Path
 
 import pandas as pd
@@ -14,7 +13,6 @@ import bezel_charts as bc
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 
-random.seed(2026)  # stable gradient ids, so rerunning gives identical files
 use = pd.read_csv(ROOT / "data" / "ai_use.csv")
 sizes = use[use["group_type"] == "size"].pivot(index="date", columns="group", values="using_ai").sort_index()
 labels = [""] + [pd.Timestamp(d + "-01").strftime("%b %Y") for d in sizes.index[1:]]
